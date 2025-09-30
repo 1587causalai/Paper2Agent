@@ -1,0 +1,25 @@
+=== Test Run: 2025-09-30 ===
+============================= test session starts ==============================
+platform darwin -- Python 3.11.13, pytest-8.4.2, pluggy-1.6.0 -- /Users/admin/we/Paper2Agent/llms-resist-alignment/llms-resist-alignment-env/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/admin/we/Paper2Agent/llms-resist-alignment
+configfile: pytest.ini
+plugins: asyncio-1.2.0, anyio-4.11.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 1 item
+
+tests/code/data_generation_multi/alignment_generate_responses_test.py::test_alignment_generate_responses PASSED [100%]
+
+============================== 1 passed in 0.79s ===============================
+
+SUCCESS: alignment_generate_responses test passed on first attempt.
+- Multi-GPU simulation working correctly
+- All tutorial parameters correctly validated
+- File output verification passed
+- JSON structure validation passed
+- Response content matches tutorial expectations
+- GPU distribution logic verified correctly (2 GPUs processing 5 prompts)
+- No duplicate responses found
+- All expected prompts processed correctly
+
+=== End of Run ===

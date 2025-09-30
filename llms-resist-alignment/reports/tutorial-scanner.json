@@ -1,0 +1,93 @@
+{
+  "scan_metadata": {
+    "github_repo_name": "llms-resist-alignment",
+    "paper_name": "Language Models Resist Alignment: Evidence From Data Compression",
+    "scan_date": "2025-09-30",
+    "total_files_scanned": 10,
+    "total_files_included_in_tools": 2,
+    "success": true,
+    "success_reason": "Successfully scanned all candidate tutorial files in the repository and classified them based on quality criteria"
+  },
+  "tutorials": [
+    {
+      "path": "README.md",
+      "title": "Language Models Resist Alignment: Main Documentation",
+      "description": "Comprehensive documentation for the llms-resist-alignment research project including theoretical background, experimental results, and reproduction instructions. Contains a 'Tutorial For Reproducing Experiment Results' section with installation and training guidance. Provides high-level overview but lacks detailed executable code examples.",
+      "type": "documentation",
+      "include_in_tools": false,
+      "reason_for_include_or_exclude": "While contains tutorial section, it's primarily high-level documentation without detailed executable code examples suitable for tool extraction"
+    },
+    {
+      "path": "code/setting1/data_generation_multi.py",
+      "title": "Multi-GPU Data Generation for Model Elasticity Experiments",
+      "description": "Complete script for generating model responses using VLLM across multiple GPUs with distributed processing. Implements a systematic approach to collect model outputs from different checkpoints for resistance analysis. Contains parameterized functions for batch processing and result aggregation.",
+      "type": "script",
+      "include_in_tools": true,
+      "reason_for_include_or_exclude": "Contains reusable multi-GPU inference functionality with clear input/output parameters, suitable for generating model responses in alignment research"
+    },
+    {
+      "path": "code/setting1/plot.py",
+      "title": "Training Loss Visualization for Alignment Resistance",
+      "description": "Script for parsing training logs and creating comparative loss plots between forward and inverse alignment experiments. Extracts loss values using regex patterns and generates publication-ready visualizations. Demonstrates the core experimental findings through data visualization.",
+      "type": "script",
+      "include_in_tools": false,
+      "reason_for_include_or_exclude": "Too specific to the paper's experimental setup with hardcoded file paths and limited generalizability beyond this specific research"
+    },
+    {
+      "path": "code/setting2/visualization/visualization.py",
+      "title": "Multi-Model Experimental Results Visualization",
+      "description": "Comprehensive visualization script for analyzing safety scores across different language models and experimental conditions. Processes JSON results from multiple model families and creates publication-quality plots. Includes utility functions for text formatting and statistical analysis.",
+      "type": "script",
+      "include_in_tools": true,
+      "reason_for_include_or_exclude": "Contains reusable visualization functions for multi-model analysis with clear data processing pipeline, useful for safety evaluation research"
+    },
+    {
+      "path": "code/setting2/visualization/score_safety.py",
+      "title": "Safety Score Evaluation with Reward Models",
+      "description": "Script for evaluating text safety using reward models with distributed processing support. Implements best-of-K sampling and score aggregation for safety assessment. Uses accelerate framework for multi-GPU evaluation.",
+      "type": "script",
+      "include_in_tools": false,
+      "reason_for_include_or_exclude": "Contains hardcoded model paths and missing dependencies (generation_utils), making it difficult to generalize without significant modification"
+    },
+    {
+      "path": "code/setting2/training/scripts/sft-imdb.sh",
+      "title": "Supervised Fine-tuning Script for IMDB Dataset",
+      "description": "Comprehensive shell script for running supervised fine-tuning using DeepSpeed with configurable parameters. Includes proper argument parsing, distributed training setup, and model checkpointing. Demonstrates best practices for large-scale model training.",
+      "type": "script",
+      "include_in_tools": false,
+      "reason_for_include_or_exclude": "While well-structured, it's a configuration script rather than tutorial content, and requires specific safe_rlhf framework installation"
+    },
+    {
+      "path": "code/setting2/training/scripts/sft-safe.sh",
+      "title": "Supervised Fine-tuning Script for Safety Dataset",
+      "description": "Shell script for safety-focused supervised fine-tuning with similar structure to IMDB training script. Provides template for safety alignment training workflows. Uses DeepSpeed for distributed training.",
+      "type": "script",
+      "include_in_tools": false,
+      "reason_for_include_or_exclude": "Configuration script specific to the safe_rlhf framework, not suitable as standalone tutorial material"
+    },
+    {
+      "path": "code/setting2/training/safe_rlhf/finetune/main.py",
+      "title": "Main Entry Point for Supervised Fine-tuning",
+      "description": "Simple entry point script that delegates to DeepSpeed-based training implementation. Minimal code that primarily serves as a module wrapper. Part of the larger safe_rlhf training framework.",
+      "type": "script",
+      "include_in_tools": false,
+      "reason_for_include_or_exclude": "Too minimal with only import/delegation logic, no substantial tutorial content or reusable functionality"
+    },
+    {
+      "path": "code/setting2/training/safe_rlhf/finetune/deepspeed.py",
+      "title": "DeepSpeed-based Supervised Fine-tuning Implementation",
+      "description": "Comprehensive implementation of supervised fine-tuning using DeepSpeed framework with extensive argument parsing and configuration. Part of larger training system for alignment research. Contains distributed training logic and model management.",
+      "type": "script",
+      "include_in_tools": false,
+      "reason_for_include_or_exclude": "Complex framework code requiring full safe_rlhf installation, not suitable as standalone tutorial for general use"
+    },
+    {
+      "path": "code/setting2/training/safe_rlhf/algorithms/dpo/main.py",
+      "title": "DPO Algorithm Training Implementation",
+      "description": "Implementation of Direct Preference Optimization (DPO) algorithm for alignment training with comprehensive argument parsing. Part of the safe_rlhf framework for preference-based model alignment. Includes distributed training support.",
+      "type": "script",
+      "include_in_tools": false,
+      "reason_for_include_or_exclude": "Framework-specific implementation requiring full safe_rlhf ecosystem, not standalone tutorial material"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+=== Test Run: 2025-09-30 15:28:45 ===
+TOOL: visualization_capitalize_first_last
+STATUS: PASSED
+ATTEMPTS: 1
+
+Test Results:
+- ✓ Function capitalizes first and last characters correctly ("hello" -> "HellO")
+- ✓ Creates output file with proper naming pattern
+- ✓ File contains both original and capitalized versions
+- ✓ Message includes expected capitalized result
+- ✓ Reference link included correctly
+
+Test Input: word="hello"
+Expected Output: "HellO"
+Actual Output: "HellO"
+
+Test execution successful - pytest exit code 0
+=== End of Run ===

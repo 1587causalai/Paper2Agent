@@ -1,0 +1,29 @@
+{
+  "scan_metadata": {
+    "github_repo_name": "llms-resist-alignment",
+    "paper_name": "Language Models Resist Alignment: Evidence From Data Compression",
+    "scan_date": "2025-09-30",
+    "total_files_scanned": 10,
+    "total_files_included_in_tools": 2,
+    "success": true,
+    "success_reason": "Successfully identified 2 high-quality tutorials suitable for tool extraction from alignment resistance research"
+  },
+  "tutorials": [
+    {
+      "path": "code/setting1/data_generation_multi.py",
+      "title": "Multi-GPU Data Generation for Model Elasticity Experiments",
+      "description": "Complete script for generating model responses using VLLM across multiple GPUs with distributed processing. Implements a systematic approach to collect model outputs from different checkpoints for resistance analysis. Contains parameterized functions for batch processing and result aggregation.",
+      "type": "script",
+      "include_in_tools": true,
+      "reason_for_include_or_exclude": "Contains reusable multi-GPU inference functionality with clear input/output parameters, suitable for generating model responses in alignment research"
+    },
+    {
+      "path": "code/setting2/visualization/visualization.py",
+      "title": "Multi-Model Experimental Results Visualization",
+      "description": "Comprehensive visualization script for analyzing safety scores across different language models and experimental conditions. Processes JSON results from multiple model families and creates publication-quality plots. Includes utility functions for text formatting and statistical analysis.",
+      "type": "script",
+      "include_in_tools": true,
+      "reason_for_include_or_exclude": "Contains reusable visualization functions for multi-model analysis with clear data processing pipeline, useful for safety evaluation research"
+    }
+  ]
+}

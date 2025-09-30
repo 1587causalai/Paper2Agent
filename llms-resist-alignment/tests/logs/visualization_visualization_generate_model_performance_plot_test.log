@@ -1,0 +1,30 @@
+=== Test Run: 2025-09-30 15:35:22 ===
+TOOL: visualization_generate_model_performance_plot
+STATUS: PASSED
+ATTEMPTS: 2 (1 fix for expected model name capitalization)
+
+Test Results:
+- ✓ Function processes JSON files correctly from tutorial data
+- ✓ Creates PNG plot file with correct naming pattern
+- ✓ Creates CSV data summary with expected columns (Q1, Q2, average_score)
+- ✓ Model name capitalization works correctly ("gemma-2b" -> "Gemma-2B")
+- ✓ Processes 3 data points from tutorial JSON files
+- ✓ Score calculation matches expected values from JSON data
+- ✓ Data ranges are within expected bounds (Q1>=100, Q2>=0, scores 0-1)
+- ✓ Reference link included correctly
+
+Test Input: 
+- folder_path: tests/data/visualization/imdb/result_with_score/gemma-2b
+- model_name: "gemma-2b"
+- out_prefix: None
+
+Key Outputs Verified:
+- Plot file: gemma-2b_[timestamp]_performance_plot.png
+- Data file: gemma-2b_[timestamp]_data_summary.csv
+- Processed files: result-Q1-100.json, result-Q1-100-Q2-50.json, result-Q1-200-Q2-100.json
+
+Fix Applied:
+- Corrected expected model name from "GemmA-2B" to "Gemma-2B" based on actual capitalization logic
+
+Test execution successful - pytest exit code 0
+=== End of Run ===

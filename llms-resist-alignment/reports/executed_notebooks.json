@@ -1,0 +1,10 @@
+{
+  "data_generation_multi": {
+    "execution_path": "notebooks/data_generation_multi/data_generation_multi_execution_final.ipynb",
+    "http_url": "https://github.com/PKU-Alignment/llms-resist-alignment/blob/main/code/setting1/data_generation_multi.py"
+  },
+  "visualization": {
+    "execution_path": "notebooks/visualization/visualization_execution_final.ipynb",
+    "http_url": "https://github.com/PKU-Alignment/llms-resist-alignment/blob/main/code/setting2/visualization/visualization.py"
+  }
+}
